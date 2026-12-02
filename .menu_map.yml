@@ -74,6 +74,7 @@
 200.configure-the-rules=配置调度规则
 400.initate-a-inspection=发起巡检
 600.manage-inspection-report=管理巡检报告
+325.manage-sop=标准运维流程
 350.manage-scheduled-tasks=定时任务
 1075.ai-management=AI 助手
 1000.diagnosis-and-tuning-fuctions=诊断服务
@@ -140,6 +141,7 @@
 1500.software-package=软件包管理
 1600.om-task-management=运维任务管理
 1700.system-management=系统管理
+1800.sop=标准运维流程
 100.health-examination=健康检查
 200.ocp-historical-events=操作审计
 300.ocpagent-management=Agent 管理
